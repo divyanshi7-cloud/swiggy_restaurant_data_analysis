@@ -34,5 +34,22 @@ This project focuses on Exploratory Data Analysis (EDA) of Swiggy restaurant lis
 The project provided practical experience in data cleaning, exploratory data analysis, statistical analysis, and data visualization using Python.
 
 ## Author
-B.Tech Data Science Student# swiggy_restaurant_data_analysis
+B.Tech Data Science Student
+# swiggy_restaurant_data_analysis
 
+## Data Visualizations
+
+### 1. Top 10 Locations by Restaurant Count
+![Top Locations](images/top_locations.png)
+
+### 2. Most Common Food Categories
+![Food Categories](images/food_categories.png)
+
+### 3. Restaurant Rating Distribution
+![Rating Distribution](images/rating_distribution.png)
+
+### 4. Delivery Time Distribution
+![Delivery Distribution](images/delivery_distribution.png)
+
+### 5. Restaurant Rating vs Delivery Time
+![Rating vs Delivery](images/rating_vs_delivery.png)
